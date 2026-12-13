@@ -1,4 +1,4 @@
 ---
 title: "Leo Cavalcante"
-description: "Personal notes on software engineering, developer experience, artificial intelligence, cloud, infrastructure, DevOps, and SRE."
+description: "Agentic AI Engineer @ PicPay | Using coding agents to build skill-driven AI agents"
 ---
