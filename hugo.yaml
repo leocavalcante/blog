@@ -14,7 +14,7 @@ languages:
     weight: 1
     title: Leo Cavalcante
     params:
-      description: Agentic AI Engineer @ PicPay | Using coding agents to build skill-driven AI agents
+      description: Anotações pessoais sobre engenharia de software, developer experience, inteligência artificial, cloud, infraestrutura, DevOps e SRE.
   en:
     locale: en
     label: English
@@ -60,7 +60,7 @@ markup:
 
 params:
   author: Leo Cavalcante
-  description: Agentic AI Engineer @ PicPay | Using coding agents to build skill-driven AI agents
+  description: Anotações pessoais sobre engenharia de software, developer experience, inteligência artificial, cloud, infraestrutura, DevOps e SRE.
   mainSections:
     - posts
   images:
